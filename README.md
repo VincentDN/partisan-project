@@ -1,5 +1,7 @@
 # Partisan Project
 
+KCC production references are indexed in [KCC Internal](https://github.com/VincentDN/kcc-internal/tree/main/projects/partisan). This repository builds and serves the public Partisan game and its GitHub Pages routes.
+
 An **interactive game design document**: a set of playable low-poly demos and an in-universe design doc for a
 casual-friendly resistance shooter. Live site (after the one-time Pages setup in
 [`docs/adr/0003-pages-deploy.md`](docs/adr/0003-pages-deploy.md)): **https://vincentdn.github.io/partisan-project/**
