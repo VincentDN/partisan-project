@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-03 — Terrifying combat, gentle acoustic camp
+
+- The game design doc gains **Terrifying combat, gentle acoustic camp**: the switch from chaotic, music-free firefights to the folk music and safety of the camp is the crux of how Partisan should feel, with rules for how the audio changes in each direction.
+- The experience page gains a full-width **Will you give your life for the resistance?** section after the trailer, over a looping combat footage slot. It shows a placeholder until `data-clip` points at a local video (own captures only); the clip plays muted and looping, and stays still under reduced motion.
+
 ## 2026-11-27 — Top bar: Play on the left; heading weight 560
 
 - **Play** now sits right after the Partisan Project mark. Experience page headings are weight 560, halfway between the earlier 700 and 420.
