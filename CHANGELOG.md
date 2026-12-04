@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-04 — Intro tutorial: This is Yantis
+
+- The game design doc gains **Intro tutorial: the RPG ambush, “This is Yantis”**: a physical, bodycam opening where two rebels hide from helicopters, check a magazine, kick open an RPG crate and ambush an APC under floating brush-script prompts, ending on the title screen.
+
 ## 2026-12-03 — Terrifying combat, gentle acoustic camp
 
 - The game design doc gains **Terrifying combat, gentle acoustic camp**: the switch from chaotic, music-free firefights to the folk music and safety of the camp is the crux of how Partisan should feel, with rules for how the audio changes in each direction.
