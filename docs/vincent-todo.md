@@ -25,12 +25,12 @@ Things only the project owner can do. Agents cannot, or must not, do these. The 
 
 The plan is [partisan-claudov-roadmap.md](partisan-claudov-roadmap.md). These six answers unblock its phases 1 and 3.
 
-- [ ] **PXC-1, what leaves Claudov before it goes public as MIT.** Recommended: move all Partisan-derived content (rifles, parts, StG 44, handling takes, `showcase/`) to the Partisan fork, with the C2, C3 and C14 weapon tasks.
+- [x] **PXC-1, what leaves Claudov before it goes public as MIT.** Recommended: move all Partisan-derived content (rifles, parts, StG 44, handling takes, `showcase/`) to the Partisan fork, with the C2, C3 and C14 weapon tasks. *Vincent said "begin" on 5 Dec 2026: the split is under way (Claudov `docs/plans/2026-12-05-partisan-split.md`). Provisional detail: the Kotwica emblem and site icons move too; still asks before creating the fork repo or deleting anything from Claudov.*
 - [ ] **PXC-2, the platform's name.** "Escape From Claudov" is a working title that echoes an existing game.
 - [ ] **PXC-3, roster size and going down.** Recommended: four operators; a downed operator is wounded 48 hours and loses their kit.
 - [ ] **PXC-4, weapon instances in the stash** (each weapon keeps its attachments and loaded rounds; needs campaign save version 2). Recommended: yes.
-- [ ] **PXC-5, solo or co-op campaign fights.** Recommended: solo first.
-- [ ] **PXC-6, the Partisan fork public or private.** Recommended: private for now.
+- [ ] **PXC-5, solo or co-op campaign fights.** Recommended: solo first. *Provisional since 5 Dec 2026: work goes ahead as solo first until Vincent decides.*
+- [ ] **PXC-6, the Partisan fork public or private.** Recommended: private for now. *Provisional since 5 Dec 2026: the fork will be created private (`VincentDN/partisan-claudov`) once Vincent OKs creating it.*
 
 ## Whenever convenient
 - [ ] **WP-Q6, manual accessibility pass.** Screen reader (NVDA or VoiceOver), 200 % zoom, high-contrast mode, a real phone.
