@@ -3,6 +3,7 @@
 ## 2026-12-07 — Experience combat section: They have taken your land
 
 - The experience page combat section now reads **They have taken your land. Take it back!**, with new copy about the Empire's occupation of Yantis, ambushing the invader and building your Resistance.
+- The small eyebrow labels above the headings (Insurgency warfare simulator, Trailer, Combat) are gone from the experience page.
 
 ## 2026-12-04 — Intro tutorial: This is Yantis
 
