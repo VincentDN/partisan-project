@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-07 — Experience combat section: They have taken your land
+
+- The experience page combat section now reads **They have taken your land. Take it back!**, with new copy about the Empire's occupation of Yantis, ambushing the invader and building your Resistance.
+
 ## 2026-12-04 — Intro tutorial: This is Yantis
 
 - The game design doc gains **Intro tutorial: the RPG ambush, “This is Yantis”**: a physical, bodycam opening where two rebels hide from helicopters, check a magazine, kick open an RPG crate and ambush an APC under floating brush-script prompts, ending on the title screen.
