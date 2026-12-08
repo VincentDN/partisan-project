@@ -15,6 +15,18 @@ the tables in §6 are generated from it.
 > [Art direction](art-direction.md) · [Engineering standards](engineering/standards.md) · [Decisions (ADRs)](adr/README.md) ·
 > [Design decisions](design-decisions/README.md)
 
+## Status — 8 December 2026: parked
+
+Vincent **parked Partisan on 5 December 2026** ("focus on core shooter and combat"). Agents start no new Partisan
+packets until he resumes it. The live Partisan thread is the [Partisan × Claudov combat module plan](partisan-claudov-roadmap.md):
+Escape From Claudov's extraction loop replaces the top-down shooter. Its split step 1 (S1, S2) is on Claudov `beta`;
+S3 is next when Partisan resumes, and the fork repository waits for Vincent's go-ahead.
+
+Owner note, 7 December 2026 (Sheepdog): Partisan is the project Vincent most wants to work on, so it stays the
+long-term goal while parked. Open question **PXC-7** in [vincent-todo.md](vincent-todo.md): ship it as part of the
+Kaiser Cat Cinema content, or release it separately under an alias. The business side of that choice (alongside
+OpenGSG and a three.js asset store) is a vdn-internal briefing, not Partisan work.
+
 ## Current delivery priority — 8 October 2026
 
 Finish and validate the **Operation Foothold vertical slice** before expanding the strategic war. The
@@ -76,6 +88,8 @@ loop of world map, three missions, loot and upgrades.
 | A Bannerlord-style 3-D world map | `map/` test; TAC-K-04 retires the retro overworld packets |
 | One loop: move on the map, convoys and cities launch missions, hunters launch the base defence, loot upgrades the band | [Campaign roadmap](campaign-roadmap.md), milestone **W**; decisions TAC-K-01 to K-04 delegated to the agent |
 | Fewer, better operator poses; tours removed | Three poses; onboarding tours deprecated |
+| Make Escape From Claudov's extraction loop the combat module (27 Nov); park Partisan (5 Dec) | [Partisan × Claudov plan](partisan-claudov-roadmap.md); status note at the top |
+| Partisan is the project to work on long term; ship it in KCC content or under an alias (7 Dec) | Decision PXC-7 in [vincent-todo.md](vincent-todo.md) |
 
 ## 4. Milestones
 

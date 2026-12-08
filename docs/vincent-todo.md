@@ -23,7 +23,7 @@ Things only the project owner can do. Agents cannot, or must not, do these. The 
 
 ## Partisan × Claudov combat module (27 November 2026)
 
-The plan is [partisan-claudov-roadmap.md](partisan-claudov-roadmap.md). These six answers unblock its phases 1 and 3.
+The plan is [partisan-claudov-roadmap.md](partisan-claudov-roadmap.md). These answers unblock its phases 1 and 3 (PXC-7 is about release, not the build).
 
 - [x] **PXC-1, what leaves Claudov before it goes public as MIT.** Recommended: move all Partisan-derived content (rifles, parts, StG 44, handling takes, `showcase/`) to the Partisan fork, with the C2, C3 and C14 weapon tasks. *Vincent said "begin" on 5 Dec 2026: the split is under way (Claudov `docs/plans/2026-12-05-partisan-split.md`). Provisional detail: the Kotwica emblem and site icons move too; still asks before creating the fork repo or deleting anything from Claudov.*
 - [ ] **PXC-2, the platform's name.** "Escape From Claudov" is a working title that echoes an existing game.
@@ -31,6 +31,7 @@ The plan is [partisan-claudov-roadmap.md](partisan-claudov-roadmap.md). These si
 - [ ] **PXC-4, weapon instances in the stash** (each weapon keeps its attachments and loaded rounds; needs campaign save version 2). Recommended: yes.
 - [ ] **PXC-5, solo or co-op campaign fights.** Recommended: solo first. *Provisional since 5 Dec 2026: work goes ahead as solo first until Vincent decides.*
 - [ ] **PXC-6, the Partisan fork public or private.** Recommended: private for now. *Provisional since 5 Dec 2026: the fork will be created private (`VincentDN/partisan-claudov`) once Vincent OKs creating it.*
+- [ ] **PXC-7, how Partisan ships** (your Sheepdog note, 7 Dec 2026). Make Partisan part of the Kaiser Cat Cinema content, even though it is far from the usual subjects, or release it under an alias. Ties to PXC-2 (name) and PXC-6 (public or private). Not urgent while Partisan is parked (5 Dec 2026).
 
 ## Whenever convenient
 - [ ] **WP-Q6, manual accessibility pass.** Screen reader (NVDA or VoiceOver), 200 % zoom, high-contrast mode, a real phone.
