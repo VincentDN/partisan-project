@@ -73,7 +73,7 @@ loop of world map, three missions, loot and upgrades.
 | **Rebel Band** (`band/`) | **Playable demo.** Bannerlord-style party screen: 44 classes in 7 tiers (heavy, medium, light), each promotion costs experience and the kit the new class carries; class tree view |
 | **Overworld Map** (`map/`) | **Playable campaign prototype.** Default 2.5D map: travel, encounters, six-to-nine-person deployment, mission return, wounds, loot, promotions, safe-haven rest/trade and Operation Foothold. Strategic hunters/resupply and browser/device acceptance remain. Fully 3D style is a Dev tools demo |
 | **Equipment Wiki** (`wiki/`) | **Live.** 4,227 lootable items (placeholder data) in a searchable catalogue; the loot tables roll from it |
-| **Shell** | Opening scene and boot, Nokia index on the table, shared top bar and music, Art Style Lab, Bench Lab, Asset Viewer, design document, this roadmap, the *Walking Through* podcast scripts |
+| **Shell** | Opening scene and boot, Nokia index on the table, shared top bar and music, Art Style Lab, Bench Lab, Asset Viewer, design document, this roadmap |
 | **Engineering** | Buildless ES modules, vendored three.js, allowlist site build, GitHub Pages; 274 unit tests, Playwright smoke, Recon acceptance and axe-core accessibility runs in CI; models parsed once per page and cloned, prefetched after load; one campaign save (`shared/campaign/state.js`, WP-W1) |
 | **Not done** | The campaign itself (map, missions and upgrades as one loop; the save exists, nothing uses it yet); durable item inventory and extraction rules; owner art sign-off on the roster; device performance acceptance; setting canon |
 

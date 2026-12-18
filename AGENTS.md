@@ -1,5 +1,7 @@
 # Partisan Project: instructions for AI agents (Claude, Codex, anyone)
 
+> **PAUSED (Vincent, 18 Dec 2026): this repository is deprecated by `VincentDN/liberation-of-yantis`.** Do not pick up packets or start new work here; do it in Liberation of Yantis. Only make changes the owner asks for by name.
+
 **Partisan Project** is an interactive game design document made of playable low-poly demos
 (Weapon Workbench, Operator Customiser, Asset Viewer) plus an in-universe design doc. Static site, no
 bundler, deployed to GitHub Pages. Owner: Vincent De Nil.
