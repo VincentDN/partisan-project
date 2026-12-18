@@ -1,5 +1,7 @@
 # Partisan Project
 
+> **Paused (18 Dec 2026).** This project is deprecated and no longer in active development. Its work continues in [Liberation of Yantis](https://github.com/VincentDN/liberation-of-yantis). The site stays up as it is; don't start new work here.
+
 KCC production references are indexed in [KCC Internal](https://github.com/VincentDN/kcc-internal/tree/main/projects/partisan). This repository builds and serves the public Partisan game and its GitHub Pages routes.
 
 An **interactive game design document**: a set of playable low-poly demos and an in-universe design doc for a

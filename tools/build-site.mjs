@@ -75,8 +75,8 @@ for (const rel of ALLOW) if (!OPTIONAL.has(rel) || fs.existsSync(rel)) copy(rel)
 // Machine-readable packets drive the live progress bars on the design doc.
 fs.copyFileSync('docs/agent-ops/packets.json', path.join(out, 'docs/packets.json'));
 
-// Render Markdown documents to HTML inside the same shell as the design doc: the master roadmap, and the Walking Through
-// podcast episodes (docs/podcast/*.md, with an index). `depth` is how deep the page sits under the site root.
+// Render Markdown documents to HTML inside the same shell as the design doc: the master roadmap and the other docs.
+// `depth` is how deep the page sits under the site root.
 function renderDoc(mdPath, outPath, {title, kicker, depth = 1, markdown = null}) {
   const up = '../'.repeat(depth);
   const dir = path.posix.dirname(mdPath);
@@ -87,8 +87,6 @@ function renderDoc(mdPath, outPath, {title, kicker, depth = 1, markdown = null})
       if (/^(\.\/)?master-roadmap\.md$/.test(href)) return `href="${up}docs/master-roadmap.html"`;
       if (/^(\.\/)?campaign-roadmap\.md$/.test(href)) return `href="${up}docs/campaign-roadmap.html"`;
       if (/^(\.\/)?[\w-]+\.html$/.test(href) && path.posix.dirname(outPath) === 'docs') return m; // a sibling page on the site
-      if (/^(\.\/)?walking-through-[\w-]+\.md$/.test(href) && path.posix.dirname(outPath) === 'docs/podcast')
-        return `href="${href.replace(/^\.\//, '').replace(/\.md$/, '.html')}"`;
       if (/^(\.\.\/)?(workbench|operator|viewer|map|convoy|band)\/?$/.test(href)) return `href="${up}${href.replace(/^\.\.\//, '')}"`;
       const clean = path.posix.normalize(path.posix.join(dir, href.replace(/^\.\//, '')));
       return `href="${REPO}/blob/main/${clean}"`;
@@ -119,31 +117,6 @@ renderDoc('docs/master-roadmap.md', 'docs/master-roadmap.html', {title: 'Master 
 renderDoc('docs/campaign-roadmap.md', 'docs/campaign-roadmap.html', {
   title: 'Campaign Roadmap',
   kicker: 'Partisan Campaign: the Bannerlord loop',
-});
-// The podcast: every episode, newest first in the index
-const episodes = fs
-  .readdirSync('docs/podcast')
-  .filter(f => /^walking-through-.*\.md$/.test(f))
-  .sort();
-for (const f of episodes) {
-  const first = fs.readFileSync(path.join('docs/podcast', f), 'utf8').split('\n')[0].replace(/^#\s*/, '');
-  renderDoc(`docs/podcast/${f}`, `docs/podcast/${f.replace(/\.md$/, '.html')}`, {
-    title: first,
-    kicker: 'Walking Through, the Partisan Project podcast',
-    depth: 2,
-  });
-}
-const list = episodes
-  .slice()
-  .reverse()
-  .map(f => `- [${fs.readFileSync(path.join('docs/podcast', f), 'utf8').split('\n')[0].replace(/^#\s*/, '')}](${f})`)
-  .join('\n');
-// the index is generated here, not a file in the repository (mdPath only places its relative links)
-renderDoc('docs/podcast/index.md', 'docs/podcast/index.html', {
-  title: 'Walking Through',
-  kicker: 'Walking Through, the Partisan Project podcast',
-  depth: 2,
-  markdown: `# Walking Through\n\nThe Partisan Project podcast: one decision per episode, walked all the way round. Narration scripts; no audio recorded yet.\n\n${list}\n`,
 });
 fs.writeFileSync(path.join(out, '.nojekyll'), '');
 fs.writeFileSync(

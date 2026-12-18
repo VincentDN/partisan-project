@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-18 — Project paused
+
+- The Partisan Project is paused and deprecated by Liberation of Yantis; README and agent instructions say so.
+- The *Walking Through* podcast scripts (`docs/podcast/`) are removed from this repository and the site no longer builds podcast pages.
+
 ## 2026-12-07 — Experience combat section: They have taken your land
 
 - The experience page combat section now reads **They have taken your land. Take it back!**, with new copy about the Empire's occupation of Yantis, ambushing the invader and building your Resistance.
